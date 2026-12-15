@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "YT Pro Lite",
+  "version": "1.0.0",
+  "description": "YouTube limpio y rapido: modo oscuro, sin anuncios/Shorts, filtros de busqueda (duracion, tema, idioma) y subtitulos/audio solo en espanol o ingles.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "p.html", "default_title": "YT Pro Lite" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["a.css"],
+      "js": ["a.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

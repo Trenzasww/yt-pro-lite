@@ -1,0 +1,62 @@
+/* Todo esta atado a clases en <html>, que se prenden/apagan desde el popup. */
+
+/* Anuncios */
+html.ytl-ads #masthead-ad,
+html.ytl-ads #player-ads,
+html.ytl-ads ytd-ad-slot-renderer,
+html.ytl-ads ytd-in-feed-ad-layout-renderer,
+html.ytl-ads ytd-display-ad-renderer,
+html.ytl-ads ytd-promoted-sparkles-web-renderer,
+html.ytl-ads ytd-promoted-video-renderer,
+html.ytl-ads ytd-banner-promo-renderer,
+html.ytl-ads ytd-statement-banner-renderer,
+html.ytl-ads ytd-companion-slot-renderer,
+html.ytl-ads .ytp-ad-overlay-container,
+html.ytl-ads .ytp-ad-overlay-slot { display: none !important; }
+
+/* Shorts */
+html.ytl-shorts ytd-reel-shelf-renderer,
+html.ytl-shorts ytd-rich-shelf-renderer[is-shorts],
+html.ytl-shorts ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html.ytl-shorts ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html.ytl-shorts ytd-video-renderer:has(a[href^="/shorts/"]),
+html.ytl-shorts ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html.ytl-shorts ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+html.ytl-shorts ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+html.ytl-shorts grid-shelf-view-model:has(a[href*="/shorts/"]) { display: none !important; }
+
+/* Interfaz limpia: estantes de relleno, merch, paneles informativos */
+html.ytl-clean ytd-rich-section-renderer,
+html.ytl-clean ytd-merch-shelf-renderer,
+html.ytl-clean ytd-ticket-shelf-renderer,
+html.ytl-clean ytd-info-panel-container-renderer,
+html.ytl-clean #donation-shelf,
+html.ytl-clean #clarify-box,
+html.ytl-clean #sponsor-button,
+html.ytl-clean ytd-guide-section-renderer:has(a[href^="/premium"]),
+html.ytl-clean ytd-compact-promoted-item-renderer,
+html.ytl-clean ytd-watch-next-secondary-results-renderer ytd-compact-radio-renderer { display: none !important; }
+
+html.ytl-nocomments ytd-comments#comments { display: none !important; }
+
+/* Fluidez: sin transiciones, sin vista previa al pasar el mouse */
+html.ytl-fast ytd-video-preview,
+html.ytl-fast #video-preview,
+html.ytl-fast yt-interaction { display: none !important; }
+html.ytl-fast *, html.ytl-fast *::before, html.ytl-fast *::after {
+  transition-duration: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+/* Barra de filtros en la busqueda */
+#ytl-bar { margin: 8px 0 14px; padding: 10px 12px; border-radius: 12px;
+  background: var(--yt-spec-badge-chip-background, rgba(127,127,127,.15));
+  color: var(--yt-spec-text-primary, #fff); font: 13px Roboto, Arial, sans-serif; }
+#ytl-bar .ytl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 3px 0; }
+#ytl-bar .ytl-lab { min-width: 78px; opacity: .65; }
+#ytl-bar .ytl-chip { border: 0; border-radius: 8px; padding: 6px 12px; cursor: pointer; font: inherit;
+  color: inherit; background: rgba(127,127,127,.22); }
+#ytl-bar .ytl-chip:hover { background: rgba(127,127,127,.38); }
+#ytl-bar .ytl-chip.on { background: var(--yt-spec-text-primary, #fff); color: var(--yt-spec-base-background, #0f0f0f); }
+#ytl-bar .ytl-num { width: 64px; padding: 5px 8px; border-radius: 8px; border: 1px solid rgba(127,127,127,.4);
+  background: transparent; color: inherit; font: inherit; }

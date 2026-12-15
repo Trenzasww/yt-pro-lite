@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<style>
+body{width:300px;margin:0;padding:12px 14px;font:13px system-ui,sans-serif;background:#1b1b1f;color:#e6e6e6}
+h1{font-size:14px;margin:0 0 8px}
+label{display:flex;justify-content:space-between;align-items:center;padding:5px 0;gap:8px}
+select,input[type=text]{background:#2c2c33;color:#eee;border:1px solid #444;border-radius:6px;padding:4px 6px;font:inherit}
+input[type=text]{width:100%;box-sizing:border-box;margin-top:4px}
+hr{border:0;border-top:1px solid #333;margin:8px 0}
+small{opacity:.6}
+</style></head>
+<body>
+<h1>YT Pro Lite</h1>
+<label>Modo oscuro <input type="checkbox" data-k="dark"></label>
+<label>Sin anuncios (saltar y ocultar) <input type="checkbox" data-k="ads"></label>
+<label>Ocultar Shorts <input type="checkbox" data-k="shorts"></label>
+<label>Interfaz limpia (estantes, merch, paneles) <input type="checkbox" data-k="clean"></label>
+<label>Ocultar comentarios <input type="checkbox" data-k="nocomments"></label>
+<label>Fluidez máxima (sin animaciones) <input type="checkbox" data-k="fast"></label>
+<hr>
+<label>Subtítulos
+  <select data-k="subs">
+    <option value="foreign">Solo si el video no está en es/en</option>
+    <option value="always">Siempre (es o en)</option>
+    <option value="off">No tocar</option>
+  </select>
+</label>
+<small>Traduce a español. El audio doblado se elige solo en es/en.</small>
+<hr>
+<div>Temas de la barra de búsqueda <small>(separados por coma)</small>
+<input type="text" data-k="topics"></div>
+<script src="p.js"></script>
+</body></html>
